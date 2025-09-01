@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Summit - Mountain Climber Portfolio</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <script>
+    // Advanced parallax effect for overlays
+    window.addEventListener('scroll', function() {
+      document.querySelectorAll('.parallax, .parallax2, .parallax3').forEach(function(el) {
+        const speed = el.classList.contains('parallax') ? 0.4 : (el.classList.contains('parallax2') ? 0.25 : 0.18);
+        const yPos = -(window.scrollY * speed);
+        el.style.backgroundPosition = `center ${yPos}px`;
+      });
+    });
+    </script>
+</head>
+<body>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="parallax" id="hero">
+            <div class="hero-content">
+                <h1>Alex Summit</h1>
+                <h2>Mountain Climber & Adventurer</h2>
+                <p>Welcome to my portfolio! I'm an avid mountain climber with a passion for conquering new heights and sharing my adventures with the world.</p>
+                <a href="#contact" class="contact-btn">Get in Touch</a>
+            </div>
+        </div>
+        <div class="section" id="about">
+            <h2>About Me</h2>
+            <p style="max-width:700px;margin:0 auto 2em;">With over a decade of experience, I have summited peaks across five continents, including Everest, Denali, and Kilimanjaro. My journey is about pushing limits, inspiring others, and respecting the mountains.</p>
+            <ul style="max-width:600px;margin:2em auto 0;text-align:left;">
+                <li>Certified Alpine Guide</li>
+                <li>Wilderness First Responder</li>
+                <li>Public Speaker & Expedition Leader</li>
+            </ul>
+        </div>
+        <div class="parallax parallax2"></div>
+        <div class="section dark" id="portfolio">
+            <h2>Portfolio</h2>
+            <p>Here are some highlights from my climbing adventures:</p>
+            <div class="portfolio-list">
+                <div class="portfolio-item">
+                    <strong>Mount Everest (8,848m)</strong>
+                    <div>North Col Route, 2023</div>
+                    <div style="margin-top:0.5em;font-size:0.95em;color:#888;">"The ultimate test of endurance and willpower."</div>
+                </div>
+                <div class="portfolio-item">
+                    <strong>Denali (6,190m)</strong>
+                    <div>West Buttress, 2022</div>
+                    <div style="margin-top:0.5em;font-size:0.95em;color:#888;">"Battling the coldest winds in North America."</div>
+                </div>
+                <div class="portfolio-item">
+                    <strong>Kilimanjaro (5,895m)</strong>
+                    <div>Machame Route, 2021</div>
+                    <div style="margin-top:0.5em;font-size:0.95em;color:#888;">"From rainforest to arctic summit in days."</div>
+                </div>
+                <div class="portfolio-item">
+                    <strong>Mont Blanc (4,808m)</strong>
+                    <div>Gouter Route, 2020</div>
+                    <div style="margin-top:0.5em;font-size:0.95em;color:#888;">"Alpine beauty and technical challenge."</div>
+                </div>
+                <div class="portfolio-item">
+                    <strong>Patagonia Expedition</strong>
+                    <div>Fitz Roy Traverse, 2019</div>
+                    <div style="margin-top:0.5em;font-size:0.95em;color:#888;">"Wild, remote, and breathtakingly beautiful."</div>
+                </div>
+            </div>
+        </div>
+        <div class="parallax parallax3"></div>
+        <div class="section" id="contact">
+            <h2>Contact</h2>
+            <p>Interested in collaborating, booking a talk, or joining an expedition? Reach out below!</p>
+            <a href="mailto:alex.summit@email.com" class="contact-btn">Email Me</a>
+        </div>
+</body>
+</html>
